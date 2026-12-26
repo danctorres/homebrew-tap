@@ -3,25 +3,25 @@ class Modelcmp < Formula
   homepage "https://github.com/danctorres/modelcmp"
   license "MIT"
 
-  base = "https://github.com/danctorres/modelcmp/releases/download/v0.7.0/modelcmp"
+  base = "https://github.com/danctorres/modelcmp/releases/download/v0.8.0/modelcmp"
   on_macos do
     on_arm do
-      url "#{base}-aarch64-apple-darwin-v0.7.0.tar.gz"
-      sha256 "b7f023abe39a73eda8531745a288c05ef003efd34b5349760ee8ab4474f6bfc3"
+      url "#{base}-aarch64-apple-darwin-v0.8.0.tar.gz"
+      sha256 "6bea58d61173a4ad09f5ea56060885d1c30aa362924b2467cc2e2c64003fe707"
     end
     on_intel do
-      url "#{base}-x86_64-apple-darwin-v0.7.0.tar.gz"
-      sha256 "3d11f9aa13bbc94e068dc29f1f35acb02c976bd2a3284764869c13e6e4bbfa93"
+      url "#{base}-x86_64-apple-darwin-v0.8.0.tar.gz"
+      sha256 "6662afed6f4f23eb5343b8a4dc3d1e6a7340073aebdada55aa0574a902245d80"
     end
   end
   on_linux do
     on_arm do
-      url "#{base}-aarch64-unknown-linux-musl-v0.7.0.tar.gz"
-      sha256 "bba1080cad1d1c13b98252060abe2893819d131153dab6ca1e86c4670002f60e"
+      url "#{base}-aarch64-unknown-linux-musl-v0.8.0.tar.gz"
+      sha256 "2ed128ab1a3132cf4b08375e87c9dce3b5e214a0c8d12ad9811570f861d1f384"
     end
     on_intel do
-      url "#{base}-x86_64-unknown-linux-musl-v0.7.0.tar.gz"
-      sha256 "36e8a78108428e493d64c82f43339eced9aa9b8228b6b782a3b051b91bf32d6a"
+      url "#{base}-x86_64-unknown-linux-musl-v0.8.0.tar.gz"
+      sha256 "7b5c01dacfb6e97335eb01790e1c40d5efbe4a10430d5a14dca9930d191fcdc9"
     end
   end
 
